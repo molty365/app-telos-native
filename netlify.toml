@@ -8,3 +8,6 @@
   to = "/index.html"
   status = 200
   force = false
+
+[functions]
+  directory = "netlify/functions"
